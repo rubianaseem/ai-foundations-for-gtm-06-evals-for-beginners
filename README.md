@@ -94,7 +94,7 @@ More in [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md).
 5. [Agents and loops](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops)
 6. Evals for beginners (this lesson)
 7. [Guardrails and human approval](https://github.com/rubianaseem/ai-foundations-for-gtm-07-guardrails-human-approval)
-8. MCP for GTM (coming soon)
+8. [MCP for GTM](https://github.com/rubianaseem/ai-foundations-for-gtm-08-mcp-for-gtm)
 
 Previous: [lesson 5](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops). Next: [lesson 7, Guardrails and human approval](https://github.com/rubianaseem/ai-foundations-for-gtm-07-guardrails-human-approval). Series index: [lesson 1 README](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does#series-index).
 
