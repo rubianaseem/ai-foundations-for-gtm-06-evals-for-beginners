@@ -1,3 +1,5 @@
+This project now lives in [ai-foundations-for-gtm](https://github.com/rubianaseem/ai-foundations-for-gtm/tree/main/06-evals-for-beginners). This repository is archived and kept for history.
+
 # AI Foundations for GTM, Lesson 6: Evals for Beginners
 
 **How to test an AI step honestly: a gold set, a baseline, a held-out set, and the ways a score can lie. Taught on messy inbound form submissions. About five minutes, no API key.**
